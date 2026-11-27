@@ -29,6 +29,19 @@ network access is needed for the text itself.
 The run reported here is one dated pass over one fixed sample. It says nothing about
 ecosystems it did not observe, and it does not rank vendors or products.
 
+## Run the audit
+
+One command, offline, no dependencies, deterministic, under one second:
+
+```bash
+python demo/audit_demo.py              # three-skill fixture
+python demo/audit_demo.py <directory>  # your own skill tree
+```
+
+The fixture is three skills, not the twelve of 2026-11-17: that run's raw scanner output was not
+retained, so the script does not claim to reproduce its "3 findings, 2 of 12" line. What it does
+reproduce is the instrument - categories, evidence lines, and the deliberate absence of severity.
+
 ## Contact
 
 Xinghua Zhao (Steven Zhao), independent researcher, ORCID iD 0009-0001-0512-1237,
