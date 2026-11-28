@@ -1,9 +1,7 @@
 .. _chapter-overview:
 
-Title
-=====
-
 Supply-Chain Security of Agent Skill Ecosystems: What a Static Audit Sees
+================================================================================
 
 Abstract
 --------
@@ -13,21 +11,15 @@ An agent skill is a manifest, a prompt and often executable assets, and the agen
 History
 -------
 
-.. list-table::
-    :header-rows: 1
-    :widths: 12 34 14 12 22
-
-    * - Version
-      - Document
-      - Date
-      - Focus Group
-      - Working Group
-    * - 0.1.0
-      - Supply-Chain Security of Agent Skill Ecosystems: What a Stat...
-      - 2026-11-10
-      - TIDA
-      - WG1 (CDRA)
-
++---------+--------------------------------------------+----------+-------------+---------------+
+| Version | Document                                   | Approval | Focus Group | Working Group |
++=========+============================================+==========+=============+===============+
+| 0.1.0   | Supply-Chain Security of Agent Skill       | —        | TIDA        | WG1 (CDRA)    |
+|         | Ecosystems: What a Static Audit Sees       |          |             |               |
++---------+--------------------------------------------+----------+-------------+---------------+
+| 0.2     | Supply-Chain Security of Agent Skill       | —        | TIDA        | WG1 (CDRA)    |
+|         | Ecosystems: What a Static Audit Sees       |          |             |               |
++---------+--------------------------------------------+----------+-------------+---------------+
 Authors
 -------
 
@@ -40,7 +32,7 @@ Authors
       - Contact
     * - Steven Zhao
       - Independent expert (individual participant), ORCID 0009-0001-0512-1237
-      - zhaoxinghua06@126.com
+      - zhaoxinghua07@126.com
 
 Keywords
 --------
@@ -63,13 +55,21 @@ which a loaded skill enters, and FG-TIDA-WG0-004 measures the same twelve
 skills with a six-dimension score; the two notes cross-check each other's
 counts.
 
-DataTracker record: FG-TIDA-WG1-006..
+DataTracker record: FG-TIDA-WG1-006, Version 0.2, State Submitted. Version history is recorded in the History table above.
+
+Note
+----
+
+This document is an individual contribution submitted to FG-TIDA Working Group 1. Nothing in this document records a working-group position or an approval.
+
+Contents
+--------
 
 .. toctree::
     :maxdepth: 3
     :numbered:
-    :hidden:
 
+    chapters/00_scope
     chapters/01_summary
     chapters/02_what_a_1_8_asks_and_what_this_note_answe
     chapters/03_the_object_under_audit
