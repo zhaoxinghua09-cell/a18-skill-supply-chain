@@ -46,3 +46,7 @@ reproduce is the instrument - categories, evidence lines, and the deliberate abs
 
 Xinghua Zhao (Steven Zhao), independent researcher, ORCID iD 0009-0001-0512-1237,
 individual capacity, no organisation represented - zhaoxinghua06@126.com
+
+---
+
+This item is part of the FG-TIDA Paris 2026 pack. One-page entry point (30 seconds, then whole → part): https://zhaoxinghua09-cell.github.io/fg-tida-paris-2026/pages/start.html · re-run in one command: https://github.com/zhaoxinghua09-cell/fg-tida-paris-2026/blob/main/RUNBOOK.md
